@@ -1,6 +1,6 @@
 # Harsh Dave — Personal Website
 
-A responsive, static personal portfolio built with plain HTML, CSS, and JavaScript. No build step, paid hosting, or framework is required.
+A responsive, editorial-style personal portfolio built with plain HTML, CSS, and JavaScript. No build step, paid hosting, or framework is required.
 
 ## Preview locally
 
@@ -29,7 +29,7 @@ Every later push to `main` will update the website.
 ## Personal details to verify
 
 - XEX is listed as February–October 2026, as supplied.
-- GlobalLogic is listed as August 2025–Present, as supplied.
+- Hitachi Digital is listed as August 2025–Present, as supplied.
 - Email and social links are linked to the addresses/handles supplied in the conversation.
 - Phone number and date of birth have deliberately been left off the public website.
 
